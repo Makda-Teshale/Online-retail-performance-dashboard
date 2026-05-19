@@ -1,0 +1,14 @@
+WITH 
+ base_data as (
+  SELECT
+    Quantity,
+    UnitPrice,
+    Quantity * UnitPrice AS revenue
+  FROM `rugged-ether-396014.project2.online_retail`
+ )
+
+SELECT 
+ SUM(revenue) AS Net_revenue,
+ SUM (CASE WHEN Quantity > 0 THEN revenue ELSE 0 END) AS Gross_Revenue,
+ SUM (CASE WHEN Quantity < 0 THEN revenue ELSE 0 END ) AS Returns_Revenue
+FROM base_data;
