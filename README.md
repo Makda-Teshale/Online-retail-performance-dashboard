@@ -41,12 +41,14 @@ Key Insights
 * Repeat customers generate the majority of revenue
 * Revenue is concentrated in UK and European markets
 * Several top-selling products also experience high return rates
+* Seasonal slump vs Year-over-Year revenue dip. 
 
 ⸻
 
 Dashboard Preview
 
-(upload screenshot here)
+<img width="2048" height="1151" alt="Dashboard 2 (10)" src="https://github.com/user-attachments/assets/bf5d6e2c-a730-43a7-b6c9-635beee65602" />
+
 
 ⸻
 
