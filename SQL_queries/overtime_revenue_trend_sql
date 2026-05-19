@@ -1,0 +1,18 @@
+WITH
+  base_data AS (
+  SELECT
+    InvoiceDate,
+    InvoiceNo,
+    Quantity,
+    UnitPrice,
+    Quantity * UnitPrice AS revenue
+  FROM
+    `rugged-ether-396014`.`project2`.`online_retail` )
+
+SELECT 
+ Extract (YEAR FROM InvoiceDate) AS year,
+ Extract (MONTH FROM InvoiceDate) AS month,
+ SUM (Quantity*UnitPrice) AS Monthly_revenue
+FROM base_data
+GROUP BY year, month
+ORDER BY year, month;
